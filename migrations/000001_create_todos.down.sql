@@ -1,0 +1,2 @@
+DROP INDEX IF EXISTS idx_todos_status;
+DROP TABLE IF EXISTS todos;
